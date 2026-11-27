@@ -1,5 +1,7 @@
 
-/* PENGATURAN DASAR */
+/* =========================
+   GLOBAL
+========================= */
 
 * {
     margin: 0;
@@ -8,33 +10,39 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #080d18;
-    color: #ffffff;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #070b14;
+    color: #e2e8f0;
     min-height: 100vh;
-    padding: 40px 20px;
+    padding: 30px 20px;
 }
 
-/* WADAH APLIKASI */
+/* =========================
+   MAIN CONTAINER
+========================= */
 
 .app {
-    max-width: 650px;
-    margin: 40px auto;
-    padding: 30px;
-    background: #111a2b;
-    border: 1px solid #263750;
-    border-radius: 16px;
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 35px;
+    background: #0f1724;
+    border: 1px solid #1e293b;
+    border-radius: 18px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
 }
 
-/* HEADER */
+/* =========================
+   HEADER
+========================= */
 
 .header {
-    margin-bottom: 35px;
+    margin-bottom: 40px;
 }
 
 .header h1 {
-    font-size: 32px;
-    letter-spacing: 1px;
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: -1px;
 }
 
 .header h1 span {
@@ -42,64 +50,90 @@ body {
 }
 
 .header p {
-    color: #8292aa;
-    margin-top: 8px;
+    color: #64748b;
     font-size: 14px;
+    margin-top: 8px;
 }
 
-/* BAGIAN TUGAS */
+/* =========================
+   TASK SECTION
+========================= */
 
 .task-section h2 {
-    font-size: 20px;
-    margin-bottom: 20px;
+    font-size: 21px;
+    margin-bottom: 22px;
 }
 
-/* INPUT */
+/* =========================
+   INPUT
+========================= */
 
 .input-group {
     display: flex;
-    gap: 10px;
+    gap: 12px;
 }
 
 input {
     flex: 1;
     min-width: 0;
-    padding: 13px;
-    border: 1px solid #33465f;
-    border-radius: 8px;
-    background: #0b1220;
-    color: white;
+    background: #080e19;
+    border: 1px solid #263449;
+    color: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 14px;
     outline: none;
+    transition: 0.2s;
 }
 
 input:focus {
     border-color: #38bdf8;
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.1);
+}
+
+input::placeholder {
+    color: #475569;
 }
 
 button {
-    padding: 12px 18px;
-    border: none;
-    border-radius: 8px;
     background: #0284c7;
-    color: white;
+    color: #ffffff;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 10px;
+    font-weight: 600;
     cursor: pointer;
+    transition: 0.2s;
 }
 
 button:hover {
     background: #0369a1;
+    transform: translateY(-1px);
 }
 
-/* INFORMASI TUGAS */
+/* =========================
+   STATISTICS
+========================= */
 
 .task-info {
     display: flex;
-    justify-content: space-between;
-    color: #8292aa;
-    font-size: 13px;
-    margin: 22px 0;
+    gap: 15px;
+    margin: 25px 0;
 }
 
-/* DAFTAR TUGAS */
+.task-info span {
+    flex: 1;
+    background: #141e2d;
+    border: 1px solid #243449;
+    padding: 16px;
+    border-radius: 12px;
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* =========================
+   TASK LIST
+========================= */
 
 #taskList {
     list-style: none;
@@ -108,44 +142,69 @@ button:hover {
 #taskList li {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    padding: 14px;
-    margin-bottom: 10px;
-    background: #1b2940;
-    border: 1px solid #293d59;
-    border-radius: 8px;
+    gap: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    background: #141e2d;
+    border: 1px solid #243449;
+    border-radius: 12px;
+    transition: 0.2s;
+}
+
+#taskList li:hover {
+    border-color: #334e68;
 }
 
 .task-text {
     flex: 1;
     overflow-wrap: anywhere;
+    cursor: pointer;
+    font-size: 14px;
 }
 
 .completed {
     text-decoration: line-through;
-    color: #8292aa;
+    color: #64748b;
 }
 
 .delete-button {
-    background: #be123c;
-    padding: 8px 12px;
+    background: #7f1d1d;
+    padding: 9px 13px;
+    border-radius: 8px;
 }
 
-/* FOOTER */
+.delete-button:hover {
+    background: #991b1b;
+}
+
+/* =========================
+   FOOTER
+========================= */
 
 footer {
+    margin-top: 40px;
     text-align: center;
-    margin-top: 35px;
-    color: #64748b;
+    color: #475569;
     font-size: 12px;
 }
 
-/* TAMPILAN HP */
+/* =========================
+   MOBILE
+========================= */
 
-@media (max-width: 480px) {
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
     .app {
-        padding: 20px;
+        margin: 20px auto;
+        padding: 22px;
+    }
+
+    .header h1 {
+        font-size: 28px;
     }
 
     .input-group {
@@ -154,5 +213,13 @@ footer {
 
     .input-group button {
         width: 100%;
+    }
+
+    .task-info {
+        flex-direction: column;
+    }
+
+    #taskList li {
+        padding: 12px;
     }
 }
