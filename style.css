@@ -1,0 +1,158 @@
+
+/* PENGATURAN DASAR */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d18;
+    color: #ffffff;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* WADAH APLIKASI */
+
+.app {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #111a2b;
+    border: 1px solid #263750;
+    border-radius: 16px;
+}
+
+/* HEADER */
+
+.header {
+    margin-bottom: 35px;
+}
+
+.header h1 {
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+.header h1 span {
+    color: #38bdf8;
+}
+
+.header p {
+    color: #8292aa;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+/* BAGIAN TUGAS */
+
+.task-section h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* INPUT */
+
+.input-group {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #33465f;
+    border-radius: 8px;
+    background: #0b1220;
+    color: white;
+    outline: none;
+}
+
+input:focus {
+    border-color: #38bdf8;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #0284c7;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0369a1;
+}
+
+/* INFORMASI TUGAS */
+
+.task-info {
+    display: flex;
+    justify-content: space-between;
+    color: #8292aa;
+    font-size: 13px;
+    margin: 22px 0;
+}
+
+/* DAFTAR TUGAS */
+
+#taskList {
+    list-style: none;
+}
+
+#taskList li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 14px;
+    margin-bottom: 10px;
+    background: #1b2940;
+    border: 1px solid #293d59;
+    border-radius: 8px;
+}
+
+.task-text {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #8292aa;
+}
+
+.delete-button {
+    background: #be123c;
+    padding: 8px 12px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    margin-top: 35px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* TAMPILAN HP */
+
+@media (max-width: 480px) {
+    .app {
+        padding: 20px;
+    }
+
+    .input-group {
+        flex-direction: column;
+    }
+
+    .input-group button {
+        width: 100%;
+    }
+}
